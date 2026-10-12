@@ -1,5 +1,8 @@
 # -*- coding: utf-8 -*-
+"""Generate localized Markdown; --check validates sources and artifacts without writing."""
+import argparse
 import json
+import sys
 import re
 from pathlib import Path
 
@@ -31,6 +34,7 @@ def project_root() -> Path:
 ROOT = project_root()
 README_DIR = ROOT / ".readme"
 CHANGELOG_DIR = ROOT / ".changelog"
+GENERATED = {}
 
 
 def load_json(path: Path):
@@ -144,9 +148,7 @@ def build_changelog_values(code, languages, changelogs):
 
 
 def write_text(path: Path, text: str):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(text, encoding="utf-8", newline="\n")
-    print(f"Generated {path.relative_to(ROOT)}")
+    GENERATED[path] = text
 
 
 def generate_readmes(languages, changelogs):
@@ -167,13 +169,37 @@ def generate_changelogs(languages, changelogs):
         write_text(CHANGELOG_DIR / f"CHANGELOG-{code}.md", output)
 
 
-def main():
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Generate localized documentation or check it without writes")
+    parser.add_argument('--check', action='store_true', help='compare sources and generated files without writing')
+    args = parser.parse_args(argv)
+    from check_translations import main as check_translations
+    if check_translations():
+        return 1
     if LANGUAGE_CODE_DEFAULT not in LANGUAGE_CODES:
         raise ValueError(f"Default language code {LANGUAGE_CODE_DEFAULT!r} is not in LANGUAGE_CODES")
+    GENERATED.clear()
     languages, changelogs = load_languages()
     generate_changelogs(languages, changelogs)
     generate_readmes(languages, changelogs)
+    actual = {path for pattern in ('README.md', 'README-*.md', 'CHANGELOG*.md', '.readme/README-*.md', '.changelog/CHANGELOG-*.md') for path in ROOT.glob(pattern)}
+    orphans = sorted(actual - set(GENERATED))
+    if orphans:
+        print('MARKDOWN_ERROR unexpected files: ' + ', '.join(str(path.relative_to(ROOT)) for path in orphans), file=sys.stderr)
+        return 1
+    if args.check:
+        drift = [str(path.relative_to(ROOT)) for path, expected in GENERATED.items()
+                 if not path.is_file() or path.read_text(encoding='utf-8') != expected]
+        if drift:
+            print('MARKDOWN_ERROR stale or missing: ' + ', '.join(drift), file=sys.stderr)
+            return 1
+    else:
+        for path, content in GENERATED.items():
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(content, encoding='utf-8', newline='\n')
+    print(f"MARKDOWN_OK languages={len(LANGUAGE_CODES)} artifacts={len(GENERATED)} mode={'check' if args.check else 'write'}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
