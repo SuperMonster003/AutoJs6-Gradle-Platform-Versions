@@ -47,7 +47,7 @@
   "text_data_updates_details": "Pour la portée complète et les conventions d'exécution, consultez",
   "h3_release_history": "Historique des versions",
   "h5_for_more_release_history": "Pour un historique plus complet, voir",
-  "h3_build": "Build",
+  "h3_build": "Compilation",
   "text_publish_build": "Publier dans le dépôt Maven local",
   "p_build_params": "Le numéro de version du plugin provient de `VERSION_NAME` dans `version.properties`",
   "h3_resource_layout": "Organisation des ressources",
