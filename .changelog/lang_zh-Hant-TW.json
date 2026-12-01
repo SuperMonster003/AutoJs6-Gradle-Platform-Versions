@@ -5,6 +5,14 @@
   "changelog_label_improvement": "優化",
   "changelog_label_dependency": "相依性",
   "$data": {
+    "v1.9.16": {
+      "released_date": "2026/12/02",
+      "improvement": [
+        "將外掛程式內建的版本相容性資料 (AGP, Gradle, Kotlin, KSP, Android Studio 等) 自動同步至官方最新資訊, 發布前已通過自動化測試與範例專案建置驗證",
+        "新增對應: Android API 37.2 最低需要 AGP 9.4.0",
+        "新增對應: Android API 37.1 最低需要 AGP 9.3.1"
+      ]
+    },
     "v1.9.15": {
       "released_date": "2026/11/27",
       "improvement": [

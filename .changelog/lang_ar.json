@@ -5,6 +5,14 @@
   "changelog_label_improvement": "تحسين",
   "changelog_label_dependency": "تبعية",
   "$data": {
+    "v1.9.16": {
+      "released_date": "2026/12/02",
+      "improvement": [
+        "مزامنة تلقائية لبيانات توافق الإصدارات المضمنة (AGP, Gradle, Kotlin, KSP, Android Studio وغيرها) مع أحدث المعلومات الرسمية, مع التحقق قبل النشر عبر الاختبارات وبناء مشروع نموذجي",
+        "إضافة تعيين: يتطلب Android API 37.2 الإصدار AGP 9.4.0",
+        "إضافة تعيين: يتطلب Android API 37.1 الإصدار AGP 9.3.1"
+      ]
+    },
     "v1.9.15": {
       "released_date": "2026/11/27",
       "improvement": [

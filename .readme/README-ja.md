@@ -85,7 +85,7 @@ pluginManagement {
         google()
     }
     plugins {
-        id("io.github.supermonster003.autojs6-platform-versions") version "1.9.15"
+        id("io.github.supermonster003.autojs6-platform-versions") version "1.9.16"
     }
 }
 
@@ -189,6 +189,14 @@ npm --prefix .utils run check-data
 
 ******
 
+# v1.9.16
+
+###### 2026/12/02
+
+* `改善` 内蔵のバージョン互換性データ (AGP, Gradle, Kotlin, KSP, Android Studio など) を公式の最新情報に自動同期し, 公開前にテストとサンプルプロジェクトのビルドで検証
+* `改善` 対応表に追加: Android API 37.2 には AGP 9.4.0 以上が必要
+* `改善` 対応表に追加: Android API 37.1 には AGP 9.3.1 以上が必要
+
 # v1.9.15
 
 ###### 2026/11/27
@@ -205,14 +213,6 @@ npm --prefix .utils run check-data
 * `改善` Android Studio のビルド番号を認識: 2026.2.3.5, 2026.2.2.11
 * `依存関係` AGP バージョンを 9.5.2 -> 9.5.3 にアップグレード
 * `依存関係` Android Studio 最新安定版を 2026.2.2.10 -> 2026.2.2.11 にアップグレード (Rabbit 2 | 2026.2.2 Patch 3)
-
-# v1.9.13
-
-###### 2026/11/25
-
-* `改善` 内蔵のバージョン互換性データ (AGP, Gradle, Kotlin, KSP, Android Studio など) を公式の最新情報に自動同期し, 公開前にテストとサンプルプロジェクトのビルドで検証
-* `改善` Android Studio のビルド番号を認識: 2026.3.1.3
-* `依存関係` AGP バージョンを 9.6.0-alpha05 -> 9.6.0-alpha06 にアップグレード
 
 ##### 詳しいリリース履歴はこちらを参照してください
 

@@ -85,7 +85,7 @@ pluginManagement {
         google()
     }
     plugins {
-        id("io.github.supermonster003.autojs6-platform-versions") version "1.9.15"
+        id("io.github.supermonster003.autojs6-platform-versions") version "1.9.16"
     }
 }
 
@@ -189,6 +189,14 @@ npm --prefix .utils run check-data
 
 ******
 
+# v1.9.16
+
+###### 2026/12/02
+
+* `优化` 将插件内置的版本兼容数据 (AGP, Gradle, Kotlin, KSP, Android Studio 等) 自动同步至官方最新信息, 发布前已通过自动化测试与示例项目构建验证
+* `优化` 新增映射: Android API 37.2 最低需要 AGP 9.4.0
+* `优化` 新增映射: Android API 37.1 最低需要 AGP 9.3.1
+
 # v1.9.15
 
 ###### 2026/11/27
@@ -205,14 +213,6 @@ npm --prefix .utils run check-data
 * `优化` 新增 Android Studio 构建号识别: 2026.2.3.5, 2026.2.2.11
 * `依赖` 升级 AGP 版本 9.5.2 -> 9.5.3
 * `依赖` 升级 Android Studio 最新稳定版本 2026.2.2.10 -> 2026.2.2.11 (Rabbit 2 | 2026.2.2 Patch 3)
-
-# v1.9.13
-
-###### 2026/11/25
-
-* `优化` 将插件内置的版本兼容数据 (AGP, Gradle, Kotlin, KSP, Android Studio 等) 自动同步至官方最新信息, 发布前已通过自动化测试与示例项目构建验证
-* `优化` 新增 Android Studio 构建号识别: 2026.3.1.3
-* `依赖` 升级 AGP 版本 9.6.0-alpha05 -> 9.6.0-alpha06
 
 ##### 更多发行历史可参阅
 

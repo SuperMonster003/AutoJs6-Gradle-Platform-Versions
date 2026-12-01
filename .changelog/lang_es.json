@@ -5,6 +5,14 @@
   "changelog_label_improvement": "Mejora",
   "changelog_label_dependency": "Dependencia",
   "$data": {
+    "v1.9.16": {
+      "released_date": "2026/12/02",
+      "improvement": [
+        "Sincronización automática de los datos integrados de compatibilidad de versiones (AGP, Gradle, Kotlin, KSP, Android Studio, etc.) con la información oficial más reciente, verificada antes de publicar mediante pruebas y la compilación del proyecto de ejemplo",
+        "Correspondencia añadida: Android API 37.2 requiere AGP 9.4.0",
+        "Correspondencia añadida: Android API 37.1 requiere AGP 9.3.1"
+      ]
+    },
     "v1.9.15": {
       "released_date": "2026/11/27",
       "improvement": [

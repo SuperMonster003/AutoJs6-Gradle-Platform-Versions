@@ -23,6 +23,14 @@ CHANGELOG.md está disponible actualmente en los siguientes idiomas:
 
 ******
 
+# v1.9.16
+
+###### 2026/12/02
+
+* `Mejora` Sincronización automática de los datos integrados de compatibilidad de versiones (AGP, Gradle, Kotlin, KSP, Android Studio, etc.) con la información oficial más reciente, verificada antes de publicar mediante pruebas y la compilación del proyecto de ejemplo
+* `Mejora` Correspondencia añadida: Android API 37.2 requiere AGP 9.4.0
+* `Mejora` Correspondencia añadida: Android API 37.1 requiere AGP 9.3.1
+
 # v1.9.15
 
 ###### 2026/11/27

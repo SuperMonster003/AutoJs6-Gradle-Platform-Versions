@@ -85,7 +85,7 @@ pluginManagement {
         google()
     }
     plugins {
-        id("io.github.supermonster003.autojs6-platform-versions") version "1.9.15"
+        id("io.github.supermonster003.autojs6-platform-versions") version "1.9.16"
     }
 }
 
@@ -189,6 +189,14 @@ For the complete update scope and execution contract, see [.utils/README.md](htt
 
 ******
 
+# v1.9.16
+
+###### 2026/12/02
+
+* `Improvement` Automatically sync the built-in version compatibility data (AGP, Gradle, Kotlin, KSP, Android Studio, etc.) with the latest official information, verified by tests and a sample project build before release
+* `Improvement` Add mapping: Android API 37.2 requires AGP 9.4.0
+* `Improvement` Add mapping: Android API 37.1 requires AGP 9.3.1
+
 # v1.9.15
 
 ###### 2026/11/27
@@ -205,14 +213,6 @@ For the complete update scope and execution contract, see [.utils/README.md](htt
 * `Improvement` Recognize Android Studio builds: 2026.2.3.5, 2026.2.2.11
 * `Dependency` Upgrade AGP version 9.5.2 -> 9.5.3
 * `Dependency` Upgrade the latest stable Android Studio version 2026.2.2.10 -> 2026.2.2.11 (Rabbit 2 | 2026.2.2 Patch 3)
-
-# v1.9.13
-
-###### 2026/11/25
-
-* `Improvement` Automatically sync the built-in version compatibility data (AGP, Gradle, Kotlin, KSP, Android Studio, etc.) with the latest official information, verified by tests and a sample project build before release
-* `Improvement` Recognize Android Studio builds: 2026.3.1.3
-* `Dependency` Upgrade AGP version 9.6.0-alpha05 -> 9.6.0-alpha06
 
 ##### For more release history, see
 

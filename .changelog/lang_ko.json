@@ -5,6 +5,14 @@
   "changelog_label_improvement": "개선",
   "changelog_label_dependency": "의존성",
   "$data": {
+    "v1.9.16": {
+      "released_date": "2026/12/02",
+      "improvement": [
+        "내장 버전 호환성 데이터 (AGP, Gradle, Kotlin, KSP, Android Studio 등) 를 공식 최신 정보에 맞춰 자동 동기화하고, 배포 전 테스트와 샘플 프로젝트 빌드로 검증함",
+        "매핑 추가: Android API 37.2에는 AGP 9.4.0 이상이 필요함",
+        "매핑 추가: Android API 37.1에는 AGP 9.3.1 이상이 필요함"
+      ]
+    },
     "v1.9.15": {
       "released_date": "2026/11/27",
       "improvement": [
