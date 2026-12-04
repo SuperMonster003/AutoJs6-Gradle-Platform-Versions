@@ -5,6 +5,17 @@
   "changelog_label_improvement": "Mejora",
   "changelog_label_dependency": "Dependencia",
   "$data": {
+    "v1.9.17": {
+      "released_date": "2026/12/04",
+      "improvement": [
+        "Sincronización automática de los datos integrados de compatibilidad de versiones (AGP, Gradle, Kotlin, KSP, Android Studio, etc.) con la información oficial más reciente, verificada antes de publicar mediante pruebas y la compilación del proyecto de ejemplo",
+        "Correspondencia añadida: KSP 2.3.15 requiere AGP 8.12.0"
+      ],
+      "dependency": [
+        "Se actualiza la versión de AGP 9.6.0-alpha07 -> 9.6.0-alpha08",
+        "Se actualiza la versión de KSP 2.3.14 -> 2.3.15"
+      ]
+    },
     "v1.9.16": {
       "released_date": "2026/12/02",
       "improvement": [

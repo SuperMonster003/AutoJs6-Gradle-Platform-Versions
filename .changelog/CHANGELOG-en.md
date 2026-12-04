@@ -23,6 +23,15 @@ CHANGELOG.md is currently available in the following languages:
 
 ******
 
+# v1.9.17
+
+###### 2026/12/04
+
+* `Improvement` Automatically sync the built-in version compatibility data (AGP, Gradle, Kotlin, KSP, Android Studio, etc.) with the latest official information, verified by tests and a sample project build before release
+* `Improvement` Add mapping: KSP 2.3.15 requires AGP 8.12.0
+* `Dependency` Upgrade AGP version 9.6.0-alpha07 -> 9.6.0-alpha08
+* `Dependency` Upgrade KSP version 2.3.14 -> 2.3.15
+
 # v1.9.16
 
 ###### 2026/12/02

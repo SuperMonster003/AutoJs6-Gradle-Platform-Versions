@@ -5,6 +5,17 @@
   "changelog_label_improvement": "优化",
   "changelog_label_dependency": "依赖",
   "$data": {
+    "v1.9.17": {
+      "released_date": "2026/12/04",
+      "improvement": [
+        "将插件内置的版本兼容数据 (AGP, Gradle, Kotlin, KSP, Android Studio 等) 自动同步至官方最新信息, 发布前已通过自动化测试与示例项目构建验证",
+        "新增映射: KSP 2.3.15 最低需要 AGP 8.12.0"
+      ],
+      "dependency": [
+        "升级 AGP 版本 9.6.0-alpha07 -> 9.6.0-alpha08",
+        "升级 KSP 版本 2.3.14 -> 2.3.15"
+      ]
+    },
     "v1.9.16": {
       "released_date": "2026/12/02",
       "improvement": [

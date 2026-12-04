@@ -85,7 +85,7 @@ pluginManagement {
         google()
     }
     plugins {
-        id("io.github.supermonster003.autojs6-platform-versions") version "1.9.16"
+        id("io.github.supermonster003.autojs6-platform-versions") version "1.9.17"
     }
 }
 
@@ -189,6 +189,15 @@ Para consultar el alcance completo y las convenciones de ejecución, consulte [.
 
 ******
 
+# v1.9.17
+
+###### 2026/12/04
+
+* `Mejora` Sincronización automática de los datos integrados de compatibilidad de versiones (AGP, Gradle, Kotlin, KSP, Android Studio, etc.) con la información oficial más reciente, verificada antes de publicar mediante pruebas y la compilación del proyecto de ejemplo
+* `Mejora` Correspondencia añadida: KSP 2.3.15 requiere AGP 8.12.0
+* `Dependencia` Se actualiza la versión de AGP 9.6.0-alpha07 -> 9.6.0-alpha08
+* `Dependencia` Se actualiza la versión de KSP 2.3.14 -> 2.3.15
+
 # v1.9.16
 
 ###### 2026/12/02
@@ -204,15 +213,6 @@ Para consultar el alcance completo y las convenciones de ejecución, consulte [.
 * `Mejora` Sincronización automática de los datos integrados de compatibilidad de versiones (AGP, Gradle, Kotlin, KSP, Android Studio, etc.) con la información oficial más reciente, verificada antes de publicar mediante pruebas y la compilación del proyecto de ejemplo
 * `Mejora` Se reconocen las compilaciones de Android Studio: 2026.3.1.4
 * `Dependencia` Se actualiza la versión de AGP 9.6.0-alpha06 -> 9.6.0-alpha07
-
-# v1.9.14
-
-###### 2026/11/26
-
-* `Mejora` Sincronización automática de los datos integrados de compatibilidad de versiones (AGP, Gradle, Kotlin, KSP, Android Studio, etc.) con la información oficial más reciente, verificada antes de publicar mediante pruebas y la compilación del proyecto de ejemplo
-* `Mejora` Se reconocen las compilaciones de Android Studio: 2026.2.3.5, 2026.2.2.11
-* `Dependencia` Se actualiza la versión de AGP 9.5.2 -> 9.5.3
-* `Dependencia` Se actualiza la última versión estable de Android Studio 2026.2.2.10 -> 2026.2.2.11 (Rabbit 2 | 2026.2.2 Patch 3)
 
 ##### Para consultar un historial más completo, véase
 
