@@ -171,7 +171,7 @@ Developers can update all compatibility data by running the interactive batch en
 run-scrapers.bat
 ```
 
-The daily workflow refreshes and validates the data, creates a patch-release commit and tag only for semantic changes, and then starts the protected dual-registry and GitHub Release chain; manual check and update-pr modes remain available:
+The data is no longer refreshed automatically and stays as of its last update; the following commands can still validate it locally:
 
 ```bash
 npm --prefix .utils ci

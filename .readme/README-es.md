@@ -171,7 +171,7 @@ Los desarrolladores pueden actualizar todos los datos de compatibilidad ejecutan
 run-scrapers.bat
 ```
 
-El workflow diario actualiza y valida los datos, crea un commit y una etiqueta de versión de parche solo cuando hay cambios semánticos y después inicia la cadena protegida de ambos registros y GitHub Release; siguen disponibles los modos manuales check y update-pr:
+Los datos ya no se actualizan automáticamente y se mantienen en el estado de su última actualización; los siguientes comandos siguen permitiendo validarlos localmente:
 
 ```bash
 npm --prefix .utils ci

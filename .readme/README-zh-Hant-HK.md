@@ -171,7 +171,7 @@ src/main/resources/org/autojs/build/platform/data/
 run-scrapers.bat
 ```
 
-每日工作流程會刷新並驗證數據, 僅在語義數據有變化時建立修訂版本提交和標籤, 隨後啟動受保護的雙倉庫與 GitHub Release 發佈鏈; 仍可手動使用 check 和 update-pr 模式:
+數據不再自動刷新, 停留在最後一次更新的狀態; 仍可用以下命令在本地驗證數據:
 
 ```bash
 npm --prefix .utils ci
